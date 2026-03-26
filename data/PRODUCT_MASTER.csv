@@ -1,0 +1,35 @@
+product_id,product_name,product_category,product_sub_category
+P001,Aurora Smartphone,Electronics,Smartphones
+P002,Vertex Phone,Electronics,Smartphones
+P003,Nova Touch,Electronics,Smartphones
+P004,Summit Laptop,Electronics,Laptops
+P005,Pioneer Notebook,Electronics,Laptops
+P006,Orbit Ultrabook,Electronics,Laptops
+P007,Horizon Tablet,Electronics,Tablets
+P008,Nimbus Pad,Electronics,Tablets
+P009,Echo Wireless Headphones,Electronics,Audio Devices
+P010,Pulse Bluetooth Speaker,Electronics,Audio Devices
+P011,ChefMate Blender,Home Appliances,Kitchen Appliances
+P012,GoldenCrust Toaster,Home Appliances,Kitchen Appliances
+P013,PureClean Vacuum,Home Appliances,Cleaning Appliances
+P014,SwiftSweep Robot Cleaner,Home Appliances,Cleaning Appliances
+P015,BreezeTower Fan,Home Appliances,Cooling Devices
+P016,ArcticAir Cooler,Home Appliances,Cooling Devices
+P017,FlexCore Dumbbell Set,Sports & Outdoors,Fitness Equipment
+P018,StridePro Treadmill,Sports & Outdoors,Fitness Equipment
+P019,TrailNest Camping Tent,Sports & Outdoors,Camping Gear
+P020,SummitSleep Sleeping Bag,Sports & Outdoors,Camping Gear
+P021,Velocity Bike Helmet,Sports & Outdoors,Cycling Accessories
+P022,RideSafe LED Bike Light,Sports & Outdoors,Cycling Accessories
+P023,Precision Ink Pen Set,Office Supplies,Writing Instruments
+P024,Graphite Sketch Pencils,Office Supplies,Writing Instruments
+P025,EcoLeaf Notebook,Office Supplies,Paper Products
+P026,BrightPrint A4 Paper Pack,Office Supplies,Paper Products
+P027,ErgoDesk Mouse Pad,Office Supplies,Desk Accessories
+P028,DeskFlow Organizer,Office Supplies,Desk Accessories
+P029,NatureCrunch Granola Bars,Food & Beverages,Healthy Snacks
+P030,Roasted Almond Snack Pack,Food & Beverages,Healthy Snacks
+P031,Mountain Spring Water,Food & Beverages,Beverages
+P032,Sunrise Orange Juice,Food & Beverages,Beverages
+P033,GoldenHarvest Oatmeal,Food & Beverages,Breakfast Foods
+P034,MorningStart Cereal,Food & Beverages,Breakfast Foods
